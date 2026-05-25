@@ -1,0 +1,301 @@
+patient_id,doctor_id,diagnosis_date,condition_name,severity,icd_code,treatment_plan,follow_up_date
+PAT0088,DOC008,2023-08-13,Anxiety Disorder,MEDIUM,F41,CBT + medication,2023-09-12
+PAT0035,DOC008,2024-01-09,Type 2 Diabetes,HIGH,E11,Diet control + Metformin,2024-03-09
+PAT0049,DOC007,2023-03-19,Depression,HIGH,F32,Antidepressants + therapy,2023-06-17
+PAT0095,DOC005,2024-03-30,Anxiety Disorder,MEDIUM,F41,CBT + medication,2024-04-29
+PAT0002,DOC006,2024-04-05,Asthma,HIGH,J45,Inhaler therapy,2024-05-05
+PAT0018,DOC017,2023-05-27,Common Cold,LOW,J00,Rest + fluids,2023-06-03
+PAT0041,DOC016,2024-01-08,Depression,HIGH,F32,Antidepressants + therapy,2024-04-07
+PAT0072,DOC019,2022-09-14,Migraine,LOW,G43,Triptan therapy,2022-10-14
+PAT0013,DOC006,2023-02-12,Hypertension,HIGH,I10,Lifestyle modification + medication,2023-05-13
+PAT0033,DOC016,2022-08-09,Hypertension,HIGH,I10,Lifestyle modification + medication,2022-11-07
+PAT0096,DOC011,2023-04-06,Type 2 Diabetes,HIGH,E11,Diet control + Metformin,2023-06-05
+PAT0047,DOC018,2023-01-05,Migraine,LOW,G43,Triptan therapy,2023-02-04
+PAT0033,DOC012,2024-04-09,Depression,HIGH,F32,Antidepressants + therapy,2024-07-08
+PAT0016,DOC012,2023-02-26,Hypertension,HIGH,I10,Lifestyle modification + medication,2023-05-27
+PAT0074,DOC019,2022-07-23,Fracture,HIGH,S52,Immobilization + surgery if needed,2022-09-21
+PAT0100,DOC010,2022-06-28,Depression,HIGH,F32,Antidepressants + therapy,2022-09-26
+PAT0087,DOC017,2022-11-29,Eczema,LOW,L20,Topical steroids,2022-12-13
+PAT0095,DOC015,2024-03-04,Asthma,HIGH,J45,Inhaler therapy,2024-04-03
+PAT0079,DOC010,2023-01-26,Type 2 Diabetes,HIGH,E11,Diet control + Metformin,2023-03-27
+PAT0019,DOC006,2023-10-09,Asthma,HIGH,J45,Inhaler therapy,2023-11-08
+PAT0081,DOC020,2023-03-08,Eczema,LOW,L20,Topical steroids,2023-03-22
+PAT0010,DOC003,2023-02-19,Fracture,HIGH,S52,Immobilization + surgery if needed,2023-04-20
+PAT0030,DOC011,2022-12-18,Anxiety Disorder,MEDIUM,F41,CBT + medication,2023-01-17
+PAT0038,DOC009,2023-10-31,Eczema,LOW,L20,Topical steroids,2023-11-14
+PAT0051,DOC009,2023-10-23,Fracture,HIGH,S52,Immobilization + surgery if needed,2023-12-22
+PAT0047,DOC019,2024-03-10,Asthma,HIGH,J45,Inhaler therapy,2024-04-09
+PAT0053,DOC006,2023-04-07,Depression,HIGH,F32,Antidepressants + therapy,2023-07-06
+PAT0003,DOC005,2024-05-24,Anxiety Disorder,MEDIUM,F41,CBT + medication,2024-06-23
+PAT0033,DOC003,2023-11-09,Osteoarthritis,MEDIUM,M15,Physiotherapy + pain management,2023-12-24
+PAT0051,DOC004,2022-06-20,Osteoarthritis,MEDIUM,M15,Physiotherapy + pain management,2022-08-04
+PAT0061,DOC018,2022-03-07,Type 2 Diabetes,HIGH,E11,Diet control + Metformin,2022-05-06
+PAT0099,DOC013,2022-01-27,Hypertension,HIGH,I10,Lifestyle modification + medication,2022-04-27
+PAT0011,DOC004,2024-02-23,Depression,HIGH,F32,Antidepressants + therapy,2024-05-23
+PAT0020,DOC003,2023-09-25,Migraine,LOW,G43,Triptan therapy,2023-10-25
+PAT0030,DOC008,2022-11-13,Common Cold,LOW,J00,Rest + fluids,2022-11-20
+PAT0081,DOC005,2023-03-30,Migraine,LOW,G43,Triptan therapy,2023-04-29
+PAT0022,DOC001,2023-06-24,Anxiety Disorder,MEDIUM,F41,CBT + medication,2023-07-24
+PAT0046,DOC011,2023-11-11,Hypertension,HIGH,I10,Lifestyle modification + medication,2024-02-09
+PAT0070,DOC009,2023-04-24,Asthma,HIGH,J45,Inhaler therapy,2023-05-24
+PAT0018,DOC018,2023-04-01,Depression,HIGH,F32,Antidepressants + therapy,2023-06-30
+PAT0077,DOC015,2023-08-29,Anxiety Disorder,MEDIUM,F41,CBT + medication,2023-09-28
+PAT0068,DOC018,2023-03-22,Fracture,HIGH,S52,Immobilization + surgery if needed,2023-05-21
+PAT0062,DOC018,2022-12-22,Migraine,LOW,G43,Triptan therapy,2023-01-21
+PAT0012,DOC015,2024-04-04,Osteoarthritis,MEDIUM,M15,Physiotherapy + pain management,2024-05-19
+PAT0053,DOC009,2023-01-10,Migraine,LOW,G43,Triptan therapy,2023-02-09
+PAT0002,DOC001,2022-11-07,Anxiety Disorder,MEDIUM,F41,CBT + medication,2022-12-07
+PAT0098,DOC005,2024-04-14,Depression,HIGH,F32,Antidepressants + therapy,2024-07-13
+PAT0061,DOC018,2022-10-21,Eczema,LOW,L20,Topical steroids,2022-11-04
+PAT0063,DOC016,2023-12-06,Hypertension,HIGH,I10,Lifestyle modification + medication,2024-03-05
+PAT0099,DOC014,2022-01-10,Migraine,LOW,G43,Triptan therapy,2022-02-09
+PAT0030,DOC001,2023-09-04,Migraine,LOW,G43,Triptan therapy,2023-10-04
+PAT0025,DOC014,2023-01-18,Depression,HIGH,F32,Antidepressants + therapy,2023-04-18
+PAT0051,DOC008,2023-03-24,Depression,HIGH,F32,Antidepressants + therapy,2023-06-22
+PAT0095,DOC013,2024-01-03,Anxiety Disorder,MEDIUM,F41,CBT + medication,2024-02-02
+PAT0034,DOC003,2022-08-14,Common Cold,LOW,J00,Rest + fluids,2022-08-21
+PAT0031,DOC017,2023-10-03,Common Cold,LOW,J00,Rest + fluids,2023-10-10
+PAT0089,DOC009,2024-04-06,Fracture,HIGH,S52,Immobilization + surgery if needed,2024-06-05
+PAT0096,DOC018,2023-10-27,Migraine,LOW,G43,Triptan therapy,2023-11-26
+PAT0025,DOC003,2023-02-27,Migraine,LOW,G43,Triptan therapy,2023-03-29
+PAT0038,DOC004,2022-05-20,Anxiety Disorder,MEDIUM,F41,CBT + medication,2022-06-19
+PAT0058,DOC009,2023-09-25,Asthma,HIGH,J45,Inhaler therapy,2023-10-25
+PAT0025,DOC011,2023-05-19,Fracture,HIGH,S52,Immobilization + surgery if needed,2023-07-18
+PAT0007,DOC018,2022-06-05,Hypertension,HIGH,I10,Lifestyle modification + medication,2022-09-03
+PAT0014,DOC010,2022-07-10,Hypertension,HIGH,I10,Lifestyle modification + medication,2022-10-08
+PAT0092,DOC015,2022-05-09,Migraine,LOW,G43,Triptan therapy,2022-06-08
+PAT0012,DOC005,2022-08-27,Hypertension,HIGH,I10,Lifestyle modification + medication,2022-11-25
+PAT0028,DOC011,2023-05-21,Hypertension,HIGH,I10,Lifestyle modification + medication,2023-08-19
+PAT0064,DOC012,2022-11-16,Common Cold,LOW,J00,Rest + fluids,2022-11-23
+PAT0005,DOC011,2023-12-15,Asthma,HIGH,J45,Inhaler therapy,2024-01-14
+PAT0097,DOC005,2024-05-13,Type 2 Diabetes,HIGH,E11,Diet control + Metformin,2024-07-12
+PAT0100,DOC013,2022-09-30,Hypertension,HIGH,I10,Lifestyle modification + medication,2022-12-29
+PAT0061,DOC006,2023-07-11,Type 2 Diabetes,HIGH,E11,Diet control + Metformin,2023-09-09
+PAT0033,DOC013,2024-05-11,Osteoarthritis,MEDIUM,M15,Physiotherapy + pain management,2024-06-25
+PAT0099,DOC008,2022-05-05,Hypertension,HIGH,I10,Lifestyle modification + medication,2022-08-03
+PAT0057,DOC008,2024-02-29,Common Cold,LOW,J00,Rest + fluids,2024-03-07
+PAT0059,DOC004,2022-07-23,Hypertension,HIGH,I10,Lifestyle modification + medication,2022-10-21
+PAT0027,DOC016,2023-11-13,Depression,HIGH,F32,Antidepressants + therapy,2024-02-11
+PAT0040,DOC011,2023-11-29,Common Cold,LOW,J00,Rest + fluids,2023-12-06
+PAT0094,DOC002,2023-10-07,Anxiety Disorder,MEDIUM,F41,CBT + medication,2023-11-06
+PAT0016,DOC009,2023-06-18,Depression,HIGH,F32,Antidepressants + therapy,2023-09-16
+PAT0039,DOC007,2023-10-16,Asthma,HIGH,J45,Inhaler therapy,2023-11-15
+PAT0086,DOC007,2022-02-23,Eczema,LOW,L20,Topical steroids,2022-03-09
+PAT0082,DOC014,2022-08-30,Type 2 Diabetes,HIGH,E11,Diet control + Metformin,2022-10-29
+PAT0022,DOC009,2022-01-16,Eczema,LOW,L20,Topical steroids,2022-01-30
+PAT0051,DOC008,2022-05-03,Fracture,HIGH,S52,Immobilization + surgery if needed,2022-07-02
+PAT0075,DOC016,2022-02-13,Hypertension,HIGH,I10,Lifestyle modification + medication,2022-05-14
+PAT0048,DOC003,2022-06-08,Fracture,HIGH,S52,Immobilization + surgery if needed,2022-08-07
+PAT0064,DOC003,2022-06-11,Osteoarthritis,MEDIUM,M15,Physiotherapy + pain management,2022-07-26
+PAT0098,DOC002,2022-12-13,Fracture,HIGH,S52,Immobilization + surgery if needed,2023-02-11
+PAT0083,DOC005,2022-12-31,Hypertension,HIGH,I10,Lifestyle modification + medication,2023-03-31
+PAT0014,DOC005,2024-03-21,Depression,HIGH,F32,Antidepressants + therapy,2024-06-19
+PAT0041,DOC018,2022-08-27,Asthma,HIGH,J45,Inhaler therapy,2022-09-26
+PAT0057,DOC007,2024-04-04,Eczema,LOW,L20,Topical steroids,2024-04-18
+PAT0049,DOC012,2023-12-07,Hypertension,HIGH,I10,Lifestyle modification + medication,2024-03-06
+PAT0006,DOC016,2022-09-14,Anxiety Disorder,MEDIUM,F41,CBT + medication,2022-10-14
+PAT0038,DOC018,2023-07-27,Asthma,HIGH,J45,Inhaler therapy,2023-08-26
+PAT0073,DOC006,2022-07-14,Asthma,HIGH,J45,Inhaler therapy,2022-08-13
+PAT0042,DOC015,2022-12-23,Depression,HIGH,F32,Antidepressants + therapy,2023-03-23
+PAT0077,DOC018,2024-06-07,Migraine,LOW,G43,Triptan therapy,2024-07-07
+PAT0068,DOC005,2022-03-12,Anxiety Disorder,MEDIUM,F41,CBT + medication,2022-04-11
+PAT0034,DOC018,2022-10-30,Asthma,HIGH,J45,Inhaler therapy,2022-11-29
+PAT0001,DOC017,2023-04-10,Eczema,LOW,L20,Topical steroids,2023-04-24
+PAT0024,DOC001,2024-01-22,Common Cold,LOW,J00,Rest + fluids,2024-01-29
+PAT0047,DOC020,2024-05-27,Fracture,HIGH,S52,Immobilization + surgery if needed,2024-07-26
+PAT0093,DOC003,2022-11-25,Osteoarthritis,MEDIUM,M15,Physiotherapy + pain management,2023-01-09
+PAT0050,DOC007,2024-04-18,Depression,HIGH,F32,Antidepressants + therapy,2024-07-17
+PAT0064,DOC018,2023-12-01,Depression,HIGH,F32,Antidepressants + therapy,2024-02-29
+PAT0037,DOC011,2023-09-20,Anxiety Disorder,MEDIUM,F41,CBT + medication,2023-10-20
+PAT0042,DOC004,2023-10-19,Common Cold,LOW,J00,Rest + fluids,2023-10-26
+PAT0085,DOC003,2023-06-20,Type 2 Diabetes,HIGH,E11,Diet control + Metformin,2023-08-19
+PAT0017,DOC006,2024-05-05,Hypertension,HIGH,I10,Lifestyle modification + medication,2024-08-03
+PAT0014,DOC016,2022-07-26,Hypertension,HIGH,I10,Lifestyle modification + medication,2022-10-24
+PAT0005,DOC019,2022-04-12,Osteoarthritis,MEDIUM,M15,Physiotherapy + pain management,2022-05-27
+PAT0063,DOC017,2023-11-05,Common Cold,LOW,J00,Rest + fluids,2023-11-12
+PAT0076,DOC009,2023-12-20,Fracture,HIGH,S52,Immobilization + surgery if needed,2024-02-18
+PAT0029,DOC020,2023-01-11,Hypertension,HIGH,I10,Lifestyle modification + medication,2023-04-11
+PAT0027,DOC016,2022-01-14,Type 2 Diabetes,HIGH,E11,Diet control + Metformin,2022-03-15
+PAT0082,DOC002,2023-04-25,Type 2 Diabetes,HIGH,E11,Diet control + Metformin,2023-06-24
+PAT0096,DOC014,2023-07-26,Eczema,LOW,L20,Topical steroids,2023-08-09
+PAT0091,DOC002,2024-03-24,Eczema,LOW,L20,Topical steroids,2024-04-07
+PAT0068,DOC002,2022-09-30,Fracture,HIGH,S52,Immobilization + surgery if needed,2022-11-29
+PAT0039,DOC003,2024-05-04,Type 2 Diabetes,HIGH,E11,Diet control + Metformin,2024-07-03
+PAT0013,DOC004,2023-06-16,Osteoarthritis,MEDIUM,M15,Physiotherapy + pain management,2023-07-31
+PAT0050,DOC007,2023-06-29,Osteoarthritis,MEDIUM,M15,Physiotherapy + pain management,2023-08-13
+PAT0085,DOC008,2023-06-23,Osteoarthritis,MEDIUM,M15,Physiotherapy + pain management,2023-08-07
+PAT0023,DOC018,2023-10-03,Fracture,HIGH,S52,Immobilization + surgery if needed,2023-12-02
+PAT0096,DOC004,2023-03-02,Depression,HIGH,F32,Antidepressants + therapy,2023-05-31
+PAT0087,DOC015,2023-01-02,Fracture,HIGH,S52,Immobilization + surgery if needed,2023-03-03
+PAT0022,DOC006,2022-04-17,Common Cold,LOW,J00,Rest + fluids,2022-04-24
+PAT0065,DOC011,2023-02-16,Depression,HIGH,F32,Antidepressants + therapy,2023-05-17
+PAT0077,DOC015,2023-07-01,Anxiety Disorder,MEDIUM,F41,CBT + medication,2023-07-31
+PAT0071,DOC011,2022-11-19,Eczema,LOW,L20,Topical steroids,2022-12-03
+PAT0098,DOC014,2023-02-27,Eczema,LOW,L20,Topical steroids,2023-03-13
+PAT0031,DOC019,2023-09-16,Eczema,LOW,L20,Topical steroids,2023-09-30
+PAT0049,DOC018,2022-08-08,Depression,HIGH,F32,Antidepressants + therapy,2022-11-06
+PAT0058,DOC015,2023-01-04,Migraine,LOW,G43,Triptan therapy,2023-02-03
+PAT0093,DOC002,2022-01-01,Common Cold,LOW,J00,Rest + fluids,2022-01-08
+PAT0003,DOC017,2023-09-03,Migraine,LOW,G43,Triptan therapy,2023-10-03
+PAT0001,DOC010,2022-11-06,Anxiety Disorder,MEDIUM,F41,CBT + medication,2022-12-06
+PAT0041,DOC001,2022-08-08,Osteoarthritis,MEDIUM,M15,Physiotherapy + pain management,2022-09-22
+PAT0066,DOC018,2023-07-21,Migraine,LOW,G43,Triptan therapy,2023-08-20
+PAT0020,DOC004,2023-08-09,Fracture,HIGH,S52,Immobilization + surgery if needed,2023-10-08
+PAT0046,DOC005,2023-04-17,Hypertension,HIGH,I10,Lifestyle modification + medication,2023-07-16
+PAT0047,DOC019,2022-09-29,Anxiety Disorder,MEDIUM,F41,CBT + medication,2022-10-29
+PAT0033,DOC010,2022-08-27,Osteoarthritis,MEDIUM,M15,Physiotherapy + pain management,2022-10-11
+PAT0052,DOC019,2023-08-08,Type 2 Diabetes,HIGH,E11,Diet control + Metformin,2023-10-07
+PAT0010,DOC011,2024-01-22,Osteoarthritis,MEDIUM,M15,Physiotherapy + pain management,2024-03-07
+PAT0063,DOC019,2022-06-27,Asthma,HIGH,J45,Inhaler therapy,2022-07-27
+PAT0083,DOC010,2023-09-02,Type 2 Diabetes,HIGH,E11,Diet control + Metformin,2023-11-01
+PAT0074,DOC013,2024-01-19,Hypertension,HIGH,I10,Lifestyle modification + medication,2024-04-18
+PAT0008,DOC011,2024-03-09,Type 2 Diabetes,HIGH,E11,Diet control + Metformin,2024-05-08
+PAT0056,DOC014,2024-06-19,Eczema,LOW,L20,Topical steroids,2024-07-03
+PAT0099,DOC008,2024-06-09,Type 2 Diabetes,HIGH,E11,Diet control + Metformin,2024-08-08
+PAT0082,DOC013,2022-01-12,Fracture,HIGH,S52,Immobilization + surgery if needed,2022-03-13
+PAT0068,DOC002,2022-11-09,Hypertension,HIGH,I10,Lifestyle modification + medication,2023-02-07
+PAT0073,DOC005,2023-07-07,Eczema,LOW,L20,Topical steroids,2023-07-21
+PAT0090,DOC008,2023-05-30,Eczema,LOW,L20,Topical steroids,2023-06-13
+PAT0087,DOC013,2022-02-21,Anxiety Disorder,MEDIUM,F41,CBT + medication,2022-03-23
+PAT0077,DOC019,2024-02-10,Asthma,HIGH,J45,Inhaler therapy,2024-03-11
+PAT0029,DOC014,2022-04-03,Depression,HIGH,F32,Antidepressants + therapy,2022-07-02
+PAT0051,DOC005,2024-03-16,Migraine,LOW,G43,Triptan therapy,2024-04-15
+PAT0011,DOC016,2022-12-11,Anxiety Disorder,MEDIUM,F41,CBT + medication,2023-01-10
+PAT0007,DOC018,2024-02-03,Fracture,HIGH,S52,Immobilization + surgery if needed,2024-04-03
+PAT0011,DOC013,2022-09-26,Common Cold,LOW,J00,Rest + fluids,2022-10-03
+PAT0100,DOC005,2023-03-21,Depression,HIGH,F32,Antidepressants + therapy,2023-06-19
+PAT0072,DOC007,2023-05-08,Anxiety Disorder,MEDIUM,F41,CBT + medication,2023-06-07
+PAT0084,DOC019,2023-02-09,Asthma,HIGH,J45,Inhaler therapy,2023-03-11
+PAT0079,DOC017,2023-07-29,Osteoarthritis,MEDIUM,M15,Physiotherapy + pain management,2023-09-12
+PAT0010,DOC009,2022-09-06,Osteoarthritis,MEDIUM,M15,Physiotherapy + pain management,2022-10-21
+PAT0088,DOC019,2022-11-28,Common Cold,LOW,J00,Rest + fluids,2022-12-05
+PAT0086,DOC014,2022-04-26,Type 2 Diabetes,HIGH,E11,Diet control + Metformin,2022-06-25
+PAT0045,DOC007,2023-01-10,Common Cold,LOW,J00,Rest + fluids,2023-01-17
+PAT0077,DOC001,2022-12-19,Eczema,LOW,L20,Topical steroids,2023-01-02
+PAT0045,DOC020,2022-06-23,Migraine,LOW,G43,Triptan therapy,2022-07-23
+PAT0019,DOC015,2023-10-01,Asthma,HIGH,J45,Inhaler therapy,2023-10-31
+PAT0030,DOC007,2024-04-17,Hypertension,HIGH,I10,Lifestyle modification + medication,2024-07-16
+PAT0097,DOC003,2022-06-09,Eczema,LOW,L20,Topical steroids,2022-06-23
+PAT0007,DOC008,2024-01-28,Type 2 Diabetes,HIGH,E11,Diet control + Metformin,2024-03-28
+PAT0037,DOC001,2022-06-01,Fracture,HIGH,S52,Immobilization + surgery if needed,2022-07-31
+PAT0015,DOC010,2023-12-12,Eczema,LOW,L20,Topical steroids,2023-12-26
+PAT0003,DOC011,2023-04-28,Asthma,HIGH,J45,Inhaler therapy,2023-05-28
+PAT0069,DOC007,2024-01-28,Osteoarthritis,MEDIUM,M15,Physiotherapy + pain management,2024-03-13
+PAT0067,DOC009,2023-07-14,Osteoarthritis,MEDIUM,M15,Physiotherapy + pain management,2023-08-28
+PAT0080,DOC005,2023-05-10,Depression,HIGH,F32,Antidepressants + therapy,2023-08-08
+PAT0075,DOC017,2023-01-21,Hypertension,HIGH,I10,Lifestyle modification + medication,2023-04-21
+PAT0022,DOC002,2022-09-19,Hypertension,HIGH,I10,Lifestyle modification + medication,2022-12-18
+PAT0090,DOC020,2022-07-25,Migraine,LOW,G43,Triptan therapy,2022-08-24
+PAT0060,DOC001,2022-02-24,Migraine,LOW,G43,Triptan therapy,2022-03-26
+PAT0085,DOC009,2023-02-02,Type 2 Diabetes,HIGH,E11,Diet control + Metformin,2023-04-03
+PAT0014,DOC001,2024-06-04,Eczema,LOW,L20,Topical steroids,2024-06-18
+PAT0084,DOC013,2024-06-07,Migraine,LOW,G43,Triptan therapy,2024-07-07
+PAT0066,DOC004,2023-01-25,Osteoarthritis,MEDIUM,M15,Physiotherapy + pain management,2023-03-11
+PAT0077,DOC018,2023-05-12,Eczema,LOW,L20,Topical steroids,2023-05-26
+PAT0026,DOC017,2022-07-10,Type 2 Diabetes,HIGH,E11,Diet control + Metformin,2022-09-08
+PAT0092,DOC001,2023-07-29,Asthma,HIGH,J45,Inhaler therapy,2023-08-28
+PAT0068,DOC010,2022-09-11,Hypertension,HIGH,I10,Lifestyle modification + medication,2022-12-10
+PAT0051,DOC006,2023-05-17,Eczema,LOW,L20,Topical steroids,2023-05-31
+PAT0088,DOC012,2022-12-22,Hypertension,HIGH,I10,Lifestyle modification + medication,2023-03-22
+PAT0039,DOC008,2023-10-03,Eczema,LOW,L20,Topical steroids,2023-10-17
+PAT0008,DOC009,2022-10-10,Depression,HIGH,F32,Antidepressants + therapy,2023-01-08
+PAT0004,DOC018,2024-04-14,Common Cold,LOW,J00,Rest + fluids,2024-04-21
+PAT0020,DOC011,2022-08-19,Migraine,LOW,G43,Triptan therapy,2022-09-18
+PAT0018,DOC003,2023-11-04,Common Cold,LOW,J00,Rest + fluids,2023-11-11
+PAT0087,DOC020,2023-06-18,Common Cold,LOW,J00,Rest + fluids,2023-06-25
+PAT0031,DOC019,2023-03-04,Osteoarthritis,MEDIUM,M15,Physiotherapy + pain management,2023-04-18
+PAT0040,DOC020,2023-03-13,Anxiety Disorder,MEDIUM,F41,CBT + medication,2023-04-12
+PAT0070,DOC005,2023-04-05,Eczema,LOW,L20,Topical steroids,2023-04-19
+PAT0018,DOC019,2023-10-31,Osteoarthritis,MEDIUM,M15,Physiotherapy + pain management,2023-12-15
+PAT0026,DOC005,2023-12-02,Depression,HIGH,F32,Antidepressants + therapy,2024-03-01
+PAT0091,DOC017,2023-12-07,Migraine,LOW,G43,Triptan therapy,2024-01-06
+PAT0099,DOC005,2023-03-17,Anxiety Disorder,MEDIUM,F41,CBT + medication,2023-04-16
+PAT0041,DOC003,2022-06-11,Fracture,HIGH,S52,Immobilization + surgery if needed,2022-08-10
+PAT0093,DOC004,2023-06-30,Depression,HIGH,F32,Antidepressants + therapy,2023-09-28
+PAT0019,DOC001,2022-11-22,Anxiety Disorder,MEDIUM,F41,CBT + medication,2022-12-22
+PAT0053,DOC010,2023-02-28,Eczema,LOW,L20,Topical steroids,2023-03-14
+PAT0082,DOC009,2024-02-03,Asthma,HIGH,J45,Inhaler therapy,2024-03-04
+PAT0025,DOC004,2024-03-08,Anxiety Disorder,MEDIUM,F41,CBT + medication,2024-04-07
+PAT0004,DOC020,2022-07-09,Anxiety Disorder,MEDIUM,F41,CBT + medication,2022-08-08
+PAT0078,DOC019,2022-10-01,Fracture,HIGH,S52,Immobilization + surgery if needed,2022-11-30
+PAT0077,DOC008,2022-08-25,Fracture,HIGH,S52,Immobilization + surgery if needed,2022-10-24
+PAT0004,DOC012,2023-12-05,Osteoarthritis,MEDIUM,M15,Physiotherapy + pain management,2024-01-19
+PAT0100,DOC016,2023-12-06,Type 2 Diabetes,HIGH,E11,Diet control + Metformin,2024-02-04
+PAT0078,DOC016,2023-05-30,Anxiety Disorder,MEDIUM,F41,CBT + medication,2023-06-29
+PAT0050,DOC016,2022-07-08,Eczema,LOW,L20,Topical steroids,2022-07-22
+PAT0021,DOC007,2022-05-21,Asthma,HIGH,J45,Inhaler therapy,2022-06-20
+PAT0053,DOC001,2022-02-03,Osteoarthritis,MEDIUM,M15,Physiotherapy + pain management,2022-03-20
+PAT0029,DOC007,2023-02-27,Migraine,LOW,G43,Triptan therapy,2023-03-29
+PAT0023,DOC015,2022-03-09,Osteoarthritis,MEDIUM,M15,Physiotherapy + pain management,2022-04-23
+PAT0089,DOC011,2023-05-17,Fracture,HIGH,S52,Immobilization + surgery if needed,2023-07-16
+PAT0055,DOC013,2022-09-10,Asthma,HIGH,J45,Inhaler therapy,2022-10-10
+PAT0095,DOC013,2023-09-15,Hypertension,HIGH,I10,Lifestyle modification + medication,2023-12-14
+PAT0079,DOC019,2023-02-08,Eczema,LOW,L20,Topical steroids,2023-02-22
+PAT0068,DOC002,2023-07-04,Fracture,HIGH,S52,Immobilization + surgery if needed,2023-09-02
+PAT0058,DOC015,2022-04-22,Depression,HIGH,F32,Antidepressants + therapy,2022-07-21
+PAT0032,DOC017,2024-06-17,Hypertension,HIGH,I10,Lifestyle modification + medication,2024-09-15
+PAT0095,DOC002,2023-02-10,Depression,HIGH,F32,Antidepressants + therapy,2023-05-11
+PAT0067,DOC002,2023-02-01,Depression,HIGH,F32,Antidepressants + therapy,2023-05-02
+PAT0057,DOC013,2022-10-26,Osteoarthritis,MEDIUM,M15,Physiotherapy + pain management,2022-12-10
+PAT0037,DOC015,2024-03-03,Migraine,LOW,G43,Triptan therapy,2024-04-02
+PAT0038,DOC020,2023-03-09,Anxiety Disorder,MEDIUM,F41,CBT + medication,2023-04-08
+PAT0067,DOC005,2023-12-08,Hypertension,HIGH,I10,Lifestyle modification + medication,2024-03-07
+PAT0083,DOC015,2024-04-29,Asthma,HIGH,J45,Inhaler therapy,2024-05-29
+PAT0065,DOC004,2024-01-10,Type 2 Diabetes,HIGH,E11,Diet control + Metformin,2024-03-10
+PAT0075,DOC018,2024-03-08,Anxiety Disorder,MEDIUM,F41,CBT + medication,2024-04-07
+PAT0053,DOC011,2023-02-07,Anxiety Disorder,MEDIUM,F41,CBT + medication,2023-03-09
+PAT0023,DOC015,2022-01-26,Asthma,HIGH,J45,Inhaler therapy,2022-02-25
+PAT0026,DOC015,2023-12-31,Fracture,HIGH,S52,Immobilization + surgery if needed,2024-02-29
+PAT0042,DOC006,2022-09-14,Type 2 Diabetes,HIGH,E11,Diet control + Metformin,2022-11-13
+PAT0015,DOC015,2022-04-04,Type 2 Diabetes,HIGH,E11,Diet control + Metformin,2022-06-03
+PAT0068,DOC013,2022-03-29,Eczema,LOW,L20,Topical steroids,2022-04-12
+PAT0021,DOC013,2023-09-19,Depression,HIGH,F32,Antidepressants + therapy,2023-12-18
+PAT0006,DOC006,2023-01-25,Depression,HIGH,F32,Antidepressants + therapy,2023-04-25
+PAT0085,DOC005,2023-08-03,Eczema,LOW,L20,Topical steroids,2023-08-17
+PAT0019,DOC006,2024-06-08,Anxiety Disorder,MEDIUM,F41,CBT + medication,2024-07-08
+PAT0040,DOC010,2023-03-06,Hypertension,HIGH,I10,Lifestyle modification + medication,2023-06-04
+PAT0081,DOC006,2022-10-23,Asthma,HIGH,J45,Inhaler therapy,2022-11-22
+PAT0026,DOC001,2022-05-15,Type 2 Diabetes,HIGH,E11,Diet control + Metformin,2022-07-14
+PAT0033,DOC001,2024-02-23,Fracture,HIGH,S52,Immobilization + surgery if needed,2024-04-23
+PAT0064,DOC018,2023-05-25,Asthma,HIGH,J45,Inhaler therapy,2023-06-24
+PAT0064,DOC008,2023-09-15,Hypertension,HIGH,I10,Lifestyle modification + medication,2023-12-14
+PAT0085,DOC016,2023-08-26,Osteoarthritis,MEDIUM,M15,Physiotherapy + pain management,2023-10-10
+PAT0057,DOC003,2023-02-24,Asthma,HIGH,J45,Inhaler therapy,2023-03-26
+PAT0001,DOC008,2023-09-07,Fracture,HIGH,S52,Immobilization + surgery if needed,2023-11-06
+PAT0080,DOC018,2022-10-12,Depression,HIGH,F32,Antidepressants + therapy,2023-01-10
+PAT0024,DOC005,2022-02-20,Osteoarthritis,MEDIUM,M15,Physiotherapy + pain management,2022-04-06
+PAT0045,DOC002,2023-10-31,Hypertension,HIGH,I10,Lifestyle modification + medication,2024-01-29
+PAT0005,DOC019,2024-05-24,Anxiety Disorder,MEDIUM,F41,CBT + medication,2024-06-23
+PAT0043,DOC003,2022-11-02,Fracture,HIGH,S52,Immobilization + surgery if needed,2023-01-01
+PAT0054,DOC006,2022-04-22,Hypertension,HIGH,I10,Lifestyle modification + medication,2022-07-21
+PAT0037,DOC020,2023-11-20,Anxiety Disorder,MEDIUM,F41,CBT + medication,2023-12-20
+PAT0072,DOC006,2023-08-10,Fracture,HIGH,S52,Immobilization + surgery if needed,2023-10-09
+PAT0075,DOC012,2024-02-07,Asthma,HIGH,J45,Inhaler therapy,2024-03-08
+PAT0099,DOC010,2022-04-06,Hypertension,HIGH,I10,Lifestyle modification + medication,2022-07-05
+PAT0049,DOC003,2023-01-13,Eczema,LOW,L20,Topical steroids,2023-01-27
+PAT0071,DOC003,2024-05-13,Common Cold,LOW,J00,Rest + fluids,2024-05-20
+PAT0018,DOC004,2023-04-28,Migraine,LOW,G43,Triptan therapy,2023-05-28
+PAT0068,DOC014,2022-12-04,Migraine,LOW,G43,Triptan therapy,2023-01-03
+PAT0090,DOC007,2022-08-03,Depression,HIGH,F32,Antidepressants + therapy,2022-11-01
+PAT0014,DOC019,2022-03-01,Fracture,HIGH,S52,Immobilization + surgery if needed,2022-04-30
+PAT0062,DOC020,2022-03-31,Depression,HIGH,F32,Antidepressants + therapy,2022-06-29
+PAT0078,DOC011,2023-03-14,Migraine,LOW,G43,Triptan therapy,2023-04-13
+PAT0074,DOC020,2023-06-23,Migraine,LOW,G43,Triptan therapy,2023-07-23
+PAT0079,DOC019,2022-05-13,Eczema,LOW,L20,Topical steroids,2022-05-27
+PAT0094,DOC016,2023-06-17,Asthma,HIGH,J45,Inhaler therapy,2023-07-17
+PAT0024,DOC020,2024-04-07,Asthma,HIGH,J45,Inhaler therapy,2024-05-07
+PAT0038,DOC007,2023-12-27,Osteoarthritis,MEDIUM,M15,Physiotherapy + pain management,2024-02-10
+PAT0004,DOC015,2022-05-02,Hypertension,HIGH,I10,Lifestyle modification + medication,2022-07-31
+PAT0027,DOC020,2024-01-26,Type 2 Diabetes,HIGH,E11,Diet control + Metformin,2024-03-26
+PAT0006,DOC011,2023-02-28,Common Cold,LOW,J00,Rest + fluids,2023-03-07
+PAT0082,DOC007,2023-07-28,Eczema,LOW,L20,Topical steroids,2023-08-11
+PAT0026,DOC010,2023-10-18,Hypertension,HIGH,I10,Lifestyle modification + medication,2024-01-16
+PAT0009,DOC010,2024-03-20,Migraine,LOW,G43,Triptan therapy,2024-04-19
+PAT0071,DOC011,2023-06-03,Migraine,LOW,G43,Triptan therapy,2023-07-03
+PAT0088,DOC011,2022-04-27,Hypertension,HIGH,I10,Lifestyle modification + medication,2022-07-26
+PAT0093,DOC019,2023-02-10,Eczema,LOW,L20,Topical steroids,2023-02-24
+PAT0023,DOC007,2022-01-30,Fracture,HIGH,S52,Immobilization + surgery if needed,2022-03-31
+PAT0044,DOC016,2024-05-03,Eczema,LOW,L20,Topical steroids,2024-05-17
+PAT0005,DOC005,2024-03-27,Asthma,HIGH,J45,Inhaler therapy,2024-04-26
+PAT0081,DOC015,2022-06-09,Asthma,HIGH,J45,Inhaler therapy,2022-07-09
+PAT0060,DOC014,2022-12-10,Depression,HIGH,F32,Antidepressants + therapy,2023-03-10

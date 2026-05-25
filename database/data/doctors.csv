@@ -1,0 +1,21 @@
+doctor_id,name,department_id,specialization,experience_years,availability,rating,max_patients_per_day
+DOC001,Dr. Arjun Sharma,DEPT001,Cardiologist,25,Mon-Fri,3.5,23
+DOC002,Dr. Priya Patel,DEPT002,Neurologist,12,Mon-Sat,3.7,18
+DOC003,Dr. Rahul Kumar,DEPT003,Orthopedic Surgeon,26,Mon-Fri,4.4,16
+DOC004,Dr. Sneha Gupta,DEPT004,Pediatrician,5,Mon-Fri,3.8,15
+DOC005,Dr. Vikram Singh,DEPT005,General Physician,22,Mon-Sat,4.6,28
+DOC006,Dr. Anita Mehta,DEPT006,Oncologist,12,Mon-Wed-Fri,4.4,15
+DOC007,Dr. Rajesh Joshi,DEPT007,Dermatologist,29,Mon-Sat,4.5,25
+DOC008,Dr. Kavita Verma,DEPT008,Psychiatrist,13,Mon-Sat,3.8,25
+DOC009,Dr. Suresh Nair,DEPT001,Cardiologist,8,Mon-Fri,4.1,26
+DOC010,Dr. Deepa Rao,DEPT002,Neurologist,16,Tue-Sat,4.7,29
+DOC011,Dr. Manish Shah,DEPT003,Orthopedic Surgeon,22,Mon-Fri,5.0,27
+DOC012,Dr. Pooja Iyer,DEPT004,Pediatrician,7,Tue-Sat,4.7,26
+DOC013,Dr. Anil Reddy,DEPT005,General Physician,23,Mon-Sat,4.6,16
+DOC014,Dr. Sunita Chandra,DEPT006,Oncologist,26,Mon-Sat,4.7,17
+DOC015,Dr. Ravi Menon,DEPT007,Dermatologist,12,Mon-Fri,4.1,29
+DOC016,Dr. Nisha Bose,DEPT008,Psychiatrist,25,Tue-Sat,3.7,26
+DOC017,Dr. Kiran Saxena,DEPT001,Cardiologist,11,Tue-Sat,4.6,17
+DOC018,Dr. Meera Pillai,DEPT002,Neurologist,24,Mon-Sat,4.3,22
+DOC019,Dr. Ashok Trivedi,DEPT003,Orthopedic Surgeon,10,Mon-Wed-Fri,4.1,22
+DOC020,Dr. Leela Nath,DEPT004,Pediatrician,26,Tue-Sat,4.8,16

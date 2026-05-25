@@ -1,0 +1,9 @@
+department_id,name,floor,head_doctor,total_beds,available_beds
+DEPT001,Cardiology,2,Dr. Sharma,30,12
+DEPT002,Neurology,3,Dr. Patel,25,8
+DEPT003,Orthopedics,4,Dr. Kumar,40,15
+DEPT004,Pediatrics,1,Dr. Gupta,35,20
+DEPT005,General Medicine,1,Dr. Singh,50,18
+DEPT006,Oncology,5,Dr. Mehta,20,5
+DEPT007,Dermatology,2,Dr. Joshi,15,10
+DEPT008,Psychiatry,3,Dr. Verma,20,7

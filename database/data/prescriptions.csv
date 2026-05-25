@@ -1,0 +1,401 @@
+patient_id,doctor_id,diagnosis_id,medication_name,dosage,frequency,duration_days,prescribed_date,status
+PAT0067,DOC010,290,Metformin,500mg,Twice daily,90,2024-05-05,discontinued
+PAT0069,DOC001,107,Cetirizine,10mg,Once daily,14,2023-07-23,discontinued
+PAT0046,DOC003,77,Cetirizine,10mg,Once daily,14,2024-03-29,completed
+PAT0049,DOC018,85,Metformin,500mg,Twice daily,90,2022-12-14,discontinued
+PAT0024,DOC020,60,Ibuprofen,400mg,As needed,5,2023-02-03,completed
+PAT0005,DOC009,212,Cetirizine,10mg,Once daily,14,2023-12-28,active
+PAT0031,DOC012,232,Metoprolol,25mg,Twice daily,30,2024-06-17,completed
+PAT0039,DOC006,58,Pantoprazole,40mg,Before meals,14,2023-06-22,completed
+PAT0026,DOC003,228,Metformin,500mg,Twice daily,90,2024-03-07,discontinued
+PAT0062,DOC017,79,Metformin,500mg,Twice daily,90,2024-03-29,active
+PAT0094,DOC017,159,Cetirizine,10mg,Once daily,14,2023-05-11,completed
+PAT0013,DOC017,68,Atorvastatin,10mg,Once daily,90,2024-02-27,active
+PAT0050,DOC017,60,Metformin,500mg,Twice daily,90,2023-04-16,active
+PAT0088,DOC020,45,Paracetamol,500mg,As needed,7,2022-02-15,completed
+PAT0014,DOC017,160,Metoprolol,25mg,Twice daily,30,2022-02-17,active
+PAT0040,DOC007,165,Ibuprofen,400mg,As needed,5,2024-02-16,active
+PAT0036,DOC018,164,Pantoprazole,40mg,Before meals,14,2022-10-21,completed
+PAT0020,DOC006,141,Amlodipine,5mg,Once daily,30,2022-10-07,active
+PAT0072,DOC017,53,Metformin,500mg,Twice daily,90,2023-09-30,active
+PAT0071,DOC011,139,Sertraline,50mg,Once daily,90,2022-12-25,active
+PAT0032,DOC006,37,Paracetamol,500mg,As needed,7,2023-08-11,completed
+PAT0070,DOC015,26,Ibuprofen,400mg,As needed,5,2022-12-13,active
+PAT0087,DOC002,55,Metformin,500mg,Twice daily,90,2023-04-28,completed
+PAT0055,DOC013,92,Metformin,500mg,Twice daily,90,2022-03-30,discontinued
+PAT0081,DOC015,183,Ibuprofen,400mg,As needed,5,2023-08-30,completed
+PAT0026,DOC018,41,Cetirizine,10mg,Once daily,14,2024-04-17,completed
+PAT0012,DOC015,50,Ibuprofen,400mg,As needed,5,2022-05-15,completed
+PAT0083,DOC015,241,Paracetamol,500mg,As needed,7,2023-12-02,active
+PAT0079,DOC009,187,Pantoprazole,40mg,Before meals,14,2022-05-28,completed
+PAT0086,DOC011,167,Atorvastatin,10mg,Once daily,90,2023-12-18,completed
+PAT0009,DOC016,58,Metoprolol,25mg,Twice daily,30,2022-01-31,completed
+PAT0022,DOC010,179,Metoprolol,25mg,Twice daily,30,2023-04-18,discontinued
+PAT0066,DOC004,208,Ibuprofen,400mg,As needed,5,2022-05-11,discontinued
+PAT0072,DOC003,155,Amlodipine,5mg,Once daily,30,2022-11-30,discontinued
+PAT0076,DOC014,123,Metoprolol,25mg,Twice daily,30,2023-02-15,discontinued
+PAT0021,DOC016,197,Pantoprazole,40mg,Before meals,14,2023-07-16,active
+PAT0089,DOC019,221,Cetirizine,10mg,Once daily,14,2022-08-02,completed
+PAT0044,DOC018,121,Ibuprofen,400mg,As needed,5,2024-03-17,active
+PAT0092,DOC019,250,Amlodipine,5mg,Once daily,30,2024-01-28,active
+PAT0060,DOC011,285,Ibuprofen,400mg,As needed,5,2023-09-03,active
+PAT0040,DOC013,36,Metoprolol,25mg,Twice daily,30,2022-06-30,discontinued
+PAT0077,DOC013,168,Amlodipine,5mg,Once daily,30,2023-12-03,completed
+PAT0028,DOC005,298,Metformin,500mg,Twice daily,90,2022-04-03,discontinued
+PAT0019,DOC005,232,Metformin,500mg,Twice daily,90,2024-02-15,discontinued
+PAT0079,DOC019,229,Paracetamol,500mg,As needed,7,2023-02-04,active
+PAT0041,DOC010,292,Pantoprazole,40mg,Before meals,14,2023-11-29,discontinued
+PAT0092,DOC012,46,Paracetamol,500mg,As needed,7,2023-03-22,discontinued
+PAT0066,DOC013,66,Metformin,500mg,Twice daily,90,2023-09-19,completed
+PAT0071,DOC002,1,Metformin,500mg,Twice daily,90,2023-01-14,discontinued
+PAT0046,DOC004,145,Sertraline,50mg,Once daily,90,2024-04-20,active
+PAT0090,DOC019,202,Pantoprazole,40mg,Before meals,14,2023-03-19,discontinued
+PAT0049,DOC013,196,Cetirizine,10mg,Once daily,14,2023-12-30,completed
+PAT0085,DOC006,244,Sertraline,50mg,Once daily,90,2022-08-05,active
+PAT0050,DOC012,214,Pantoprazole,40mg,Before meals,14,2023-07-23,active
+PAT0086,DOC005,69,Paracetamol,500mg,As needed,7,2024-06-12,active
+PAT0003,DOC005,250,Amlodipine,5mg,Once daily,30,2023-10-26,discontinued
+PAT0011,DOC005,213,Amoxicillin,500mg,Three times daily,7,2022-05-20,completed
+PAT0080,DOC006,233,Ibuprofen,400mg,As needed,5,2023-03-12,discontinued
+PAT0058,DOC013,182,Amoxicillin,500mg,Three times daily,7,2023-07-20,active
+PAT0078,DOC001,296,Atorvastatin,10mg,Once daily,90,2023-03-11,completed
+PAT0065,DOC009,211,Pantoprazole,40mg,Before meals,14,2023-12-31,discontinued
+PAT0005,DOC002,291,Ibuprofen,400mg,As needed,5,2023-01-11,completed
+PAT0075,DOC016,41,Cetirizine,10mg,Once daily,14,2022-04-26,active
+PAT0097,DOC009,239,Sertraline,50mg,Once daily,90,2024-05-29,discontinued
+PAT0079,DOC003,126,Amlodipine,5mg,Once daily,30,2023-06-20,completed
+PAT0082,DOC018,297,Amlodipine,5mg,Once daily,30,2023-12-02,completed
+PAT0044,DOC018,6,Ibuprofen,400mg,As needed,5,2022-02-24,completed
+PAT0061,DOC019,170,Metoprolol,25mg,Twice daily,30,2023-06-09,completed
+PAT0038,DOC010,86,Cetirizine,10mg,Once daily,14,2024-03-28,active
+PAT0039,DOC019,134,Ibuprofen,400mg,As needed,5,2024-02-07,active
+PAT0022,DOC019,27,Metoprolol,25mg,Twice daily,30,2023-08-16,discontinued
+PAT0095,DOC020,14,Paracetamol,500mg,As needed,7,2024-04-08,completed
+PAT0017,DOC017,40,Metoprolol,25mg,Twice daily,30,2022-03-26,completed
+PAT0079,DOC009,141,Paracetamol,500mg,As needed,7,2022-05-16,completed
+PAT0015,DOC020,90,Metformin,500mg,Twice daily,90,2024-01-30,discontinued
+PAT0058,DOC012,90,Atorvastatin,10mg,Once daily,90,2023-11-06,completed
+PAT0024,DOC017,17,Pantoprazole,40mg,Before meals,14,2023-05-12,completed
+PAT0077,DOC005,254,Amlodipine,5mg,Once daily,30,2022-05-29,completed
+PAT0085,DOC015,86,Amoxicillin,500mg,Three times daily,7,2022-09-01,active
+PAT0045,DOC002,136,Ibuprofen,400mg,As needed,5,2024-01-22,active
+PAT0060,DOC013,244,Metformin,500mg,Twice daily,90,2022-06-21,completed
+PAT0097,DOC018,120,Metoprolol,25mg,Twice daily,30,2024-02-04,completed
+PAT0034,DOC005,272,Amoxicillin,500mg,Three times daily,7,2023-05-01,completed
+PAT0058,DOC013,162,Metformin,500mg,Twice daily,90,2022-10-23,discontinued
+PAT0069,DOC012,222,Metformin,500mg,Twice daily,90,2022-04-10,discontinued
+PAT0035,DOC009,51,Paracetamol,500mg,As needed,7,2022-12-10,completed
+PAT0060,DOC008,100,Ibuprofen,400mg,As needed,5,2023-02-05,discontinued
+PAT0089,DOC006,161,Cetirizine,10mg,Once daily,14,2023-11-25,discontinued
+PAT0002,DOC003,7,Metformin,500mg,Twice daily,90,2023-11-20,completed
+PAT0014,DOC015,180,Amlodipine,5mg,Once daily,30,2023-06-22,active
+PAT0025,DOC002,13,Paracetamol,500mg,As needed,7,2022-09-15,discontinued
+PAT0077,DOC007,63,Amlodipine,5mg,Once daily,30,2022-02-28,discontinued
+PAT0078,DOC005,193,Amlodipine,5mg,Once daily,30,2022-03-30,discontinued
+PAT0024,DOC004,95,Ibuprofen,400mg,As needed,5,2024-04-02,completed
+PAT0085,DOC003,233,Paracetamol,500mg,As needed,7,2023-04-24,completed
+PAT0086,DOC011,132,Amoxicillin,500mg,Three times daily,7,2023-12-10,active
+PAT0100,DOC002,196,Amlodipine,5mg,Once daily,30,2022-10-11,completed
+PAT0034,DOC009,92,Cetirizine,10mg,Once daily,14,2022-03-03,completed
+PAT0026,DOC020,202,Amlodipine,5mg,Once daily,30,2023-05-19,active
+PAT0019,DOC018,221,Metoprolol,25mg,Twice daily,30,2022-04-22,active
+PAT0014,DOC015,133,Ibuprofen,400mg,As needed,5,2023-10-21,active
+PAT0010,DOC019,129,Metformin,500mg,Twice daily,90,2022-03-16,completed
+PAT0020,DOC001,20,Metformin,500mg,Twice daily,90,2023-05-25,discontinued
+PAT0020,DOC011,201,Amoxicillin,500mg,Three times daily,7,2022-09-30,discontinued
+PAT0091,DOC016,245,Metformin,500mg,Twice daily,90,2023-06-12,completed
+PAT0094,DOC003,277,Amoxicillin,500mg,Three times daily,7,2024-05-14,active
+PAT0089,DOC016,63,Metformin,500mg,Twice daily,90,2023-01-29,discontinued
+PAT0043,DOC010,206,Sertraline,50mg,Once daily,90,2023-01-03,active
+PAT0069,DOC011,42,Amlodipine,5mg,Once daily,30,2023-01-10,completed
+PAT0026,DOC006,284,Paracetamol,500mg,As needed,7,2023-10-26,active
+PAT0025,DOC010,200,Amoxicillin,500mg,Three times daily,7,2023-11-08,active
+PAT0011,DOC015,98,Cetirizine,10mg,Once daily,14,2023-05-14,active
+PAT0004,DOC019,123,Metformin,500mg,Twice daily,90,2022-07-17,completed
+PAT0070,DOC010,256,Amoxicillin,500mg,Three times daily,7,2022-03-06,discontinued
+PAT0005,DOC011,29,Metoprolol,25mg,Twice daily,30,2022-01-17,completed
+PAT0016,DOC007,268,Metformin,500mg,Twice daily,90,2023-02-20,completed
+PAT0095,DOC019,120,Sertraline,50mg,Once daily,90,2022-06-02,active
+PAT0019,DOC016,10,Metformin,500mg,Twice daily,90,2024-01-24,completed
+PAT0032,DOC005,8,Ibuprofen,400mg,As needed,5,2022-02-16,active
+PAT0013,DOC015,88,Metformin,500mg,Twice daily,90,2022-11-11,discontinued
+PAT0014,DOC004,255,Amlodipine,5mg,Once daily,30,2024-04-17,discontinued
+PAT0009,DOC007,219,Ibuprofen,400mg,As needed,5,2022-08-14,completed
+PAT0016,DOC019,280,Amoxicillin,500mg,Three times daily,7,2022-11-29,active
+PAT0028,DOC002,89,Cetirizine,10mg,Once daily,14,2024-05-06,completed
+PAT0036,DOC005,213,Amlodipine,5mg,Once daily,30,2022-05-04,active
+PAT0022,DOC015,125,Cetirizine,10mg,Once daily,14,2023-07-21,discontinued
+PAT0013,DOC020,193,Metformin,500mg,Twice daily,90,2022-05-17,active
+PAT0063,DOC003,4,Metformin,500mg,Twice daily,90,2024-06-19,active
+PAT0091,DOC019,146,Atorvastatin,10mg,Once daily,90,2022-04-02,completed
+PAT0017,DOC007,74,Metoprolol,25mg,Twice daily,30,2023-12-10,discontinued
+PAT0058,DOC014,123,Paracetamol,500mg,As needed,7,2023-06-20,active
+PAT0005,DOC020,93,Ibuprofen,400mg,As needed,5,2023-12-10,discontinued
+PAT0012,DOC010,179,Metoprolol,25mg,Twice daily,30,2023-09-19,completed
+PAT0031,DOC007,61,Metformin,500mg,Twice daily,90,2023-07-26,discontinued
+PAT0047,DOC018,260,Amlodipine,5mg,Once daily,30,2023-09-26,active
+PAT0081,DOC007,142,Metoprolol,25mg,Twice daily,30,2024-02-28,active
+PAT0020,DOC016,255,Pantoprazole,40mg,Before meals,14,2022-04-26,active
+PAT0006,DOC002,187,Atorvastatin,10mg,Once daily,90,2023-11-18,completed
+PAT0033,DOC011,233,Pantoprazole,40mg,Before meals,14,2023-03-22,active
+PAT0007,DOC018,91,Amlodipine,5mg,Once daily,30,2024-01-29,active
+PAT0066,DOC004,37,Metformin,500mg,Twice daily,90,2023-05-12,active
+PAT0075,DOC011,215,Metoprolol,25mg,Twice daily,30,2023-08-30,active
+PAT0100,DOC004,167,Cetirizine,10mg,Once daily,14,2022-08-24,active
+PAT0095,DOC014,103,Amlodipine,5mg,Once daily,30,2022-08-31,completed
+PAT0061,DOC019,249,Pantoprazole,40mg,Before meals,14,2022-03-17,active
+PAT0028,DOC020,233,Amoxicillin,500mg,Three times daily,7,2022-05-29,active
+PAT0018,DOC015,100,Amoxicillin,500mg,Three times daily,7,2023-01-18,discontinued
+PAT0026,DOC011,66,Cetirizine,10mg,Once daily,14,2022-10-04,active
+PAT0036,DOC005,57,Ibuprofen,400mg,As needed,5,2022-03-03,completed
+PAT0022,DOC011,113,Metoprolol,25mg,Twice daily,30,2023-03-05,completed
+PAT0082,DOC020,88,Ibuprofen,400mg,As needed,5,2022-06-10,discontinued
+PAT0030,DOC003,211,Sertraline,50mg,Once daily,90,2024-05-25,discontinued
+PAT0028,DOC019,243,Metoprolol,25mg,Twice daily,30,2024-06-01,completed
+PAT0094,DOC014,127,Paracetamol,500mg,As needed,7,2022-01-15,active
+PAT0075,DOC008,77,Cetirizine,10mg,Once daily,14,2023-03-21,discontinued
+PAT0006,DOC002,241,Metformin,500mg,Twice daily,90,2023-03-04,discontinued
+PAT0055,DOC017,202,Sertraline,50mg,Once daily,90,2022-02-04,completed
+PAT0064,DOC008,43,Amlodipine,5mg,Once daily,30,2023-04-09,discontinued
+PAT0094,DOC014,112,Metformin,500mg,Twice daily,90,2023-12-11,active
+PAT0031,DOC003,9,Cetirizine,10mg,Once daily,14,2022-10-30,completed
+PAT0091,DOC015,293,Paracetamol,500mg,As needed,7,2022-06-15,discontinued
+PAT0059,DOC015,71,Ibuprofen,400mg,As needed,5,2022-01-25,discontinued
+PAT0048,DOC015,1,Amoxicillin,500mg,Three times daily,7,2022-07-09,discontinued
+PAT0089,DOC011,272,Amlodipine,5mg,Once daily,30,2023-01-30,active
+PAT0097,DOC009,278,Paracetamol,500mg,As needed,7,2023-03-13,discontinued
+PAT0088,DOC003,172,Pantoprazole,40mg,Before meals,14,2024-03-17,discontinued
+PAT0087,DOC012,27,Metformin,500mg,Twice daily,90,2023-06-12,active
+PAT0060,DOC020,21,Amoxicillin,500mg,Three times daily,7,2023-01-10,completed
+PAT0083,DOC018,35,Cetirizine,10mg,Once daily,14,2022-06-29,discontinued
+PAT0043,DOC008,277,Pantoprazole,40mg,Before meals,14,2022-05-22,active
+PAT0097,DOC019,108,Metoprolol,25mg,Twice daily,30,2024-01-26,discontinued
+PAT0046,DOC009,258,Pantoprazole,40mg,Before meals,14,2022-11-25,discontinued
+PAT0007,DOC003,191,Amoxicillin,500mg,Three times daily,7,2022-10-11,completed
+PAT0065,DOC017,63,Metoprolol,25mg,Twice daily,30,2023-05-13,completed
+PAT0069,DOC010,232,Sertraline,50mg,Once daily,90,2023-11-26,discontinued
+PAT0087,DOC003,97,Cetirizine,10mg,Once daily,14,2024-03-30,completed
+PAT0051,DOC006,148,Amlodipine,5mg,Once daily,30,2022-03-24,active
+PAT0036,DOC004,76,Amlodipine,5mg,Once daily,30,2022-06-18,completed
+PAT0027,DOC017,12,Atorvastatin,10mg,Once daily,90,2024-06-14,completed
+PAT0070,DOC005,243,Amoxicillin,500mg,Three times daily,7,2023-11-30,completed
+PAT0095,DOC001,150,Amoxicillin,500mg,Three times daily,7,2023-03-31,active
+PAT0030,DOC017,172,Amlodipine,5mg,Once daily,30,2022-01-23,completed
+PAT0084,DOC011,249,Ibuprofen,400mg,As needed,5,2022-12-18,discontinued
+PAT0071,DOC015,235,Sertraline,50mg,Once daily,90,2024-05-12,completed
+PAT0040,DOC006,134,Ibuprofen,400mg,As needed,5,2022-05-16,active
+PAT0037,DOC002,76,Metoprolol,25mg,Twice daily,30,2023-01-16,completed
+PAT0022,DOC020,83,Paracetamol,500mg,As needed,7,2023-04-12,discontinued
+PAT0024,DOC006,79,Sertraline,50mg,Once daily,90,2022-10-20,active
+PAT0006,DOC011,295,Pantoprazole,40mg,Before meals,14,2022-04-30,active
+PAT0048,DOC006,106,Metoprolol,25mg,Twice daily,30,2022-09-24,discontinued
+PAT0041,DOC012,76,Metformin,500mg,Twice daily,90,2023-11-13,completed
+PAT0021,DOC018,155,Metoprolol,25mg,Twice daily,30,2023-07-07,active
+PAT0064,DOC005,235,Metformin,500mg,Twice daily,90,2023-02-19,completed
+PAT0095,DOC018,260,Atorvastatin,10mg,Once daily,90,2022-01-05,completed
+PAT0038,DOC019,76,Paracetamol,500mg,As needed,7,2023-05-01,discontinued
+PAT0089,DOC004,246,Metoprolol,25mg,Twice daily,30,2022-12-13,active
+PAT0071,DOC004,158,Atorvastatin,10mg,Once daily,90,2023-11-26,active
+PAT0029,DOC015,183,Amoxicillin,500mg,Three times daily,7,2023-09-25,active
+PAT0078,DOC007,299,Cetirizine,10mg,Once daily,14,2022-02-26,discontinued
+PAT0099,DOC009,101,Pantoprazole,40mg,Before meals,14,2024-03-11,active
+PAT0058,DOC003,263,Amlodipine,5mg,Once daily,30,2023-07-06,completed
+PAT0041,DOC020,262,Pantoprazole,40mg,Before meals,14,2023-05-18,active
+PAT0019,DOC014,190,Cetirizine,10mg,Once daily,14,2023-02-12,completed
+PAT0037,DOC012,180,Cetirizine,10mg,Once daily,14,2022-01-13,completed
+PAT0072,DOC003,111,Metoprolol,25mg,Twice daily,30,2024-06-14,discontinued
+PAT0054,DOC015,148,Metoprolol,25mg,Twice daily,30,2024-01-30,active
+PAT0054,DOC005,45,Amoxicillin,500mg,Three times daily,7,2024-01-17,active
+PAT0061,DOC017,172,Pantoprazole,40mg,Before meals,14,2022-11-07,active
+PAT0049,DOC003,4,Ibuprofen,400mg,As needed,5,2024-02-14,completed
+PAT0023,DOC018,237,Paracetamol,500mg,As needed,7,2023-03-01,discontinued
+PAT0018,DOC007,96,Ibuprofen,400mg,As needed,5,2024-02-13,completed
+PAT0063,DOC002,155,Paracetamol,500mg,As needed,7,2023-07-22,discontinued
+PAT0072,DOC015,115,Paracetamol,500mg,As needed,7,2023-05-21,active
+PAT0034,DOC010,242,Metformin,500mg,Twice daily,90,2022-06-07,active
+PAT0023,DOC016,126,Paracetamol,500mg,As needed,7,2023-03-04,active
+PAT0036,DOC016,35,Amlodipine,5mg,Once daily,30,2024-02-23,discontinued
+PAT0062,DOC019,224,Cetirizine,10mg,Once daily,14,2023-08-19,completed
+PAT0016,DOC012,263,Metoprolol,25mg,Twice daily,30,2023-12-12,discontinued
+PAT0034,DOC006,298,Ibuprofen,400mg,As needed,5,2022-01-18,active
+PAT0060,DOC005,183,Atorvastatin,10mg,Once daily,90,2022-11-24,active
+PAT0047,DOC014,183,Metformin,500mg,Twice daily,90,2022-10-07,active
+PAT0068,DOC003,264,Paracetamol,500mg,As needed,7,2022-10-26,active
+PAT0013,DOC020,86,Atorvastatin,10mg,Once daily,90,2024-02-23,discontinued
+PAT0041,DOC010,139,Cetirizine,10mg,Once daily,14,2024-06-12,discontinued
+PAT0069,DOC019,181,Cetirizine,10mg,Once daily,14,2022-04-09,active
+PAT0067,DOC010,191,Metformin,500mg,Twice daily,90,2022-05-21,completed
+PAT0021,DOC004,112,Amoxicillin,500mg,Three times daily,7,2022-12-15,active
+PAT0025,DOC018,270,Sertraline,50mg,Once daily,90,2022-08-15,discontinued
+PAT0097,DOC004,214,Sertraline,50mg,Once daily,90,2023-12-21,completed
+PAT0017,DOC001,246,Amlodipine,5mg,Once daily,30,2022-04-30,completed
+PAT0047,DOC005,227,Paracetamol,500mg,As needed,7,2023-12-09,discontinued
+PAT0044,DOC006,156,Sertraline,50mg,Once daily,90,2024-02-21,active
+PAT0017,DOC005,117,Amlodipine,5mg,Once daily,30,2022-08-16,completed
+PAT0017,DOC003,218,Atorvastatin,10mg,Once daily,90,2022-08-03,discontinued
+PAT0003,DOC016,221,Amlodipine,5mg,Once daily,30,2022-03-21,active
+PAT0005,DOC017,31,Pantoprazole,40mg,Before meals,14,2022-04-21,completed
+PAT0006,DOC003,155,Amlodipine,5mg,Once daily,30,2022-09-17,discontinued
+PAT0013,DOC004,106,Metformin,500mg,Twice daily,90,2024-02-12,discontinued
+PAT0086,DOC012,15,Pantoprazole,40mg,Before meals,14,2022-07-09,active
+PAT0096,DOC009,297,Atorvastatin,10mg,Once daily,90,2024-05-16,completed
+PAT0065,DOC020,124,Cetirizine,10mg,Once daily,14,2022-06-14,discontinued
+PAT0013,DOC019,8,Ibuprofen,400mg,As needed,5,2022-03-11,discontinued
+PAT0025,DOC010,88,Pantoprazole,40mg,Before meals,14,2024-01-03,discontinued
+PAT0013,DOC007,259,Metformin,500mg,Twice daily,90,2024-01-13,discontinued
+PAT0090,DOC019,95,Metoprolol,25mg,Twice daily,30,2023-01-11,completed
+PAT0046,DOC013,218,Amlodipine,5mg,Once daily,30,2022-07-05,active
+PAT0053,DOC004,161,Sertraline,50mg,Once daily,90,2022-08-22,active
+PAT0067,DOC005,254,Metoprolol,25mg,Twice daily,30,2022-04-23,completed
+PAT0093,DOC002,43,Paracetamol,500mg,As needed,7,2023-07-25,completed
+PAT0050,DOC010,234,Metoprolol,25mg,Twice daily,30,2022-04-29,discontinued
+PAT0057,DOC008,284,Paracetamol,500mg,As needed,7,2023-12-05,completed
+PAT0055,DOC007,36,Paracetamol,500mg,As needed,7,2024-05-25,completed
+PAT0002,DOC016,54,Cetirizine,10mg,Once daily,14,2022-07-03,completed
+PAT0085,DOC003,62,Metoprolol,25mg,Twice daily,30,2023-06-20,active
+PAT0089,DOC019,53,Amoxicillin,500mg,Three times daily,7,2023-02-15,discontinued
+PAT0047,DOC007,174,Atorvastatin,10mg,Once daily,90,2022-03-08,active
+PAT0052,DOC004,120,Ibuprofen,400mg,As needed,5,2024-05-14,completed
+PAT0098,DOC019,140,Metoprolol,25mg,Twice daily,30,2022-10-13,discontinued
+PAT0061,DOC020,208,Amoxicillin,500mg,Three times daily,7,2022-12-31,completed
+PAT0019,DOC015,56,Sertraline,50mg,Once daily,90,2022-10-13,active
+PAT0064,DOC008,69,Paracetamol,500mg,As needed,7,2023-05-17,active
+PAT0007,DOC003,256,Amlodipine,5mg,Once daily,30,2024-01-26,discontinued
+PAT0049,DOC020,168,Metformin,500mg,Twice daily,90,2022-07-03,active
+PAT0080,DOC004,40,Paracetamol,500mg,As needed,7,2023-09-29,discontinued
+PAT0064,DOC015,104,Sertraline,50mg,Once daily,90,2024-02-25,completed
+PAT0065,DOC009,278,Metoprolol,25mg,Twice daily,30,2023-05-18,completed
+PAT0003,DOC002,221,Sertraline,50mg,Once daily,90,2023-07-14,active
+PAT0041,DOC013,227,Amoxicillin,500mg,Three times daily,7,2023-04-06,completed
+PAT0023,DOC018,156,Metformin,500mg,Twice daily,90,2022-02-03,discontinued
+PAT0056,DOC005,160,Atorvastatin,10mg,Once daily,90,2023-05-19,discontinued
+PAT0098,DOC004,292,Amoxicillin,500mg,Three times daily,7,2023-05-15,discontinued
+PAT0071,DOC018,293,Metoprolol,25mg,Twice daily,30,2023-11-07,completed
+PAT0021,DOC017,29,Metoprolol,25mg,Twice daily,30,2023-07-30,completed
+PAT0076,DOC013,181,Paracetamol,500mg,As needed,7,2023-05-22,completed
+PAT0004,DOC019,24,Cetirizine,10mg,Once daily,14,2022-03-04,active
+PAT0095,DOC019,14,Cetirizine,10mg,Once daily,14,2022-12-24,discontinued
+PAT0013,DOC014,177,Cetirizine,10mg,Once daily,14,2023-01-25,completed
+PAT0008,DOC008,127,Amoxicillin,500mg,Three times daily,7,2022-12-26,active
+PAT0011,DOC003,157,Paracetamol,500mg,As needed,7,2023-08-30,active
+PAT0003,DOC018,167,Cetirizine,10mg,Once daily,14,2022-06-23,active
+PAT0055,DOC019,264,Metoprolol,25mg,Twice daily,30,2023-11-05,completed
+PAT0090,DOC016,12,Paracetamol,500mg,As needed,7,2022-01-21,completed
+PAT0050,DOC011,294,Amoxicillin,500mg,Three times daily,7,2023-08-08,active
+PAT0089,DOC007,173,Metoprolol,25mg,Twice daily,30,2022-04-13,completed
+PAT0098,DOC011,86,Sertraline,50mg,Once daily,90,2024-04-10,discontinued
+PAT0056,DOC007,255,Paracetamol,500mg,As needed,7,2023-01-08,discontinued
+PAT0069,DOC007,148,Amlodipine,5mg,Once daily,30,2024-05-10,completed
+PAT0074,DOC013,116,Metformin,500mg,Twice daily,90,2022-11-01,discontinued
+PAT0075,DOC004,173,Amlodipine,5mg,Once daily,30,2024-01-05,completed
+PAT0068,DOC016,219,Amlodipine,5mg,Once daily,30,2023-08-04,active
+PAT0010,DOC010,259,Cetirizine,10mg,Once daily,14,2024-03-25,completed
+PAT0070,DOC011,103,Amoxicillin,500mg,Three times daily,7,2023-11-11,completed
+PAT0080,DOC017,233,Amoxicillin,500mg,Three times daily,7,2022-09-15,discontinued
+PAT0003,DOC017,96,Sertraline,50mg,Once daily,90,2022-07-04,discontinued
+PAT0085,DOC015,138,Metoprolol,25mg,Twice daily,30,2022-08-07,discontinued
+PAT0079,DOC014,290,Sertraline,50mg,Once daily,90,2024-04-08,discontinued
+PAT0026,DOC012,237,Metformin,500mg,Twice daily,90,2023-06-19,active
+PAT0096,DOC010,223,Pantoprazole,40mg,Before meals,14,2022-06-04,completed
+PAT0009,DOC007,212,Cetirizine,10mg,Once daily,14,2024-05-30,completed
+PAT0021,DOC009,121,Paracetamol,500mg,As needed,7,2023-10-24,completed
+PAT0020,DOC007,15,Pantoprazole,40mg,Before meals,14,2022-04-27,active
+PAT0063,DOC018,224,Paracetamol,500mg,As needed,7,2023-04-21,completed
+PAT0021,DOC009,70,Metformin,500mg,Twice daily,90,2022-07-26,active
+PAT0036,DOC018,91,Paracetamol,500mg,As needed,7,2024-03-19,discontinued
+PAT0063,DOC001,29,Metformin,500mg,Twice daily,90,2024-01-10,active
+PAT0039,DOC003,209,Cetirizine,10mg,Once daily,14,2023-09-09,completed
+PAT0093,DOC005,121,Amlodipine,5mg,Once daily,30,2023-02-11,active
+PAT0065,DOC004,268,Ibuprofen,400mg,As needed,5,2024-01-23,discontinued
+PAT0068,DOC009,255,Ibuprofen,400mg,As needed,5,2024-03-04,active
+PAT0016,DOC011,169,Pantoprazole,40mg,Before meals,14,2023-09-07,discontinued
+PAT0096,DOC008,217,Amoxicillin,500mg,Three times daily,7,2024-04-05,active
+PAT0023,DOC007,141,Atorvastatin,10mg,Once daily,90,2022-04-20,completed
+PAT0076,DOC002,252,Amoxicillin,500mg,Three times daily,7,2022-09-18,discontinued
+PAT0015,DOC011,280,Cetirizine,10mg,Once daily,14,2023-12-18,completed
+PAT0032,DOC009,75,Metoprolol,25mg,Twice daily,30,2023-12-01,completed
+PAT0048,DOC010,11,Metoprolol,25mg,Twice daily,30,2024-01-03,discontinued
+PAT0095,DOC002,123,Ibuprofen,400mg,As needed,5,2022-02-05,completed
+PAT0040,DOC012,63,Sertraline,50mg,Once daily,90,2023-01-29,discontinued
+PAT0057,DOC013,5,Pantoprazole,40mg,Before meals,14,2024-05-28,completed
+PAT0012,DOC008,153,Paracetamol,500mg,As needed,7,2022-11-05,active
+PAT0081,DOC011,209,Atorvastatin,10mg,Once daily,90,2023-03-26,active
+PAT0011,DOC016,242,Paracetamol,500mg,As needed,7,2024-06-06,discontinued
+PAT0043,DOC014,52,Amoxicillin,500mg,Three times daily,7,2024-05-11,active
+PAT0009,DOC012,216,Paracetamol,500mg,As needed,7,2023-06-03,discontinued
+PAT0042,DOC015,15,Sertraline,50mg,Once daily,90,2024-01-26,active
+PAT0057,DOC005,2,Atorvastatin,10mg,Once daily,90,2023-10-08,completed
+PAT0040,DOC011,295,Pantoprazole,40mg,Before meals,14,2023-10-06,active
+PAT0032,DOC017,67,Amlodipine,5mg,Once daily,30,2022-06-11,discontinued
+PAT0041,DOC015,245,Amoxicillin,500mg,Three times daily,7,2024-03-22,discontinued
+PAT0023,DOC019,168,Atorvastatin,10mg,Once daily,90,2022-09-24,completed
+PAT0054,DOC012,94,Pantoprazole,40mg,Before meals,14,2022-03-28,completed
+PAT0074,DOC008,11,Amoxicillin,500mg,Three times daily,7,2024-05-04,active
+PAT0079,DOC008,46,Sertraline,50mg,Once daily,90,2023-10-25,completed
+PAT0090,DOC006,26,Pantoprazole,40mg,Before meals,14,2022-09-26,completed
+PAT0077,DOC009,77,Ibuprofen,400mg,As needed,5,2023-03-16,active
+PAT0073,DOC004,8,Cetirizine,10mg,Once daily,14,2022-06-24,discontinued
+PAT0099,DOC015,254,Sertraline,50mg,Once daily,90,2023-03-22,active
+PAT0027,DOC007,137,Pantoprazole,40mg,Before meals,14,2024-01-01,completed
+PAT0017,DOC014,106,Metoprolol,25mg,Twice daily,30,2023-01-27,discontinued
+PAT0037,DOC007,215,Pantoprazole,40mg,Before meals,14,2024-04-23,active
+PAT0019,DOC001,149,Amoxicillin,500mg,Three times daily,7,2024-03-22,completed
+PAT0058,DOC008,190,Pantoprazole,40mg,Before meals,14,2023-09-25,discontinued
+PAT0002,DOC016,69,Metoprolol,25mg,Twice daily,30,2022-03-29,completed
+PAT0028,DOC013,217,Amoxicillin,500mg,Three times daily,7,2023-12-05,discontinued
+PAT0010,DOC004,286,Ibuprofen,400mg,As needed,5,2022-09-20,active
+PAT0031,DOC016,182,Metformin,500mg,Twice daily,90,2022-12-07,discontinued
+PAT0096,DOC002,3,Ibuprofen,400mg,As needed,5,2023-12-28,completed
+PAT0049,DOC010,203,Sertraline,50mg,Once daily,90,2023-09-27,discontinued
+PAT0072,DOC002,298,Cetirizine,10mg,Once daily,14,2022-05-16,active
+PAT0065,DOC016,174,Paracetamol,500mg,As needed,7,2022-06-23,completed
+PAT0041,DOC017,222,Atorvastatin,10mg,Once daily,90,2022-04-02,active
+PAT0041,DOC002,66,Paracetamol,500mg,As needed,7,2022-04-30,completed
+PAT0047,DOC014,145,Paracetamol,500mg,As needed,7,2024-02-05,completed
+PAT0098,DOC009,265,Ibuprofen,400mg,As needed,5,2024-04-29,completed
+PAT0041,DOC016,78,Amoxicillin,500mg,Three times daily,7,2022-06-18,discontinued
+PAT0025,DOC005,28,Metoprolol,25mg,Twice daily,30,2022-02-24,active
+PAT0061,DOC009,84,Atorvastatin,10mg,Once daily,90,2022-02-06,discontinued
+PAT0015,DOC016,21,Metoprolol,25mg,Twice daily,30,2023-03-23,completed
+PAT0072,DOC016,235,Cetirizine,10mg,Once daily,14,2023-12-28,completed
+PAT0093,DOC005,64,Amlodipine,5mg,Once daily,30,2024-05-16,completed
+PAT0037,DOC006,87,Amlodipine,5mg,Once daily,30,2022-07-28,discontinued
+PAT0035,DOC019,300,Sertraline,50mg,Once daily,90,2024-04-22,active
+PAT0068,DOC019,93,Ibuprofen,400mg,As needed,5,2022-01-05,completed
+PAT0099,DOC016,49,Amlodipine,5mg,Once daily,30,2022-09-10,completed
+PAT0088,DOC004,202,Metformin,500mg,Twice daily,90,2022-10-19,completed
+PAT0042,DOC005,15,Ibuprofen,400mg,As needed,5,2022-04-19,active
+PAT0091,DOC016,233,Metoprolol,25mg,Twice daily,30,2024-04-30,discontinued
+PAT0085,DOC001,169,Paracetamol,500mg,As needed,7,2023-09-01,active
+PAT0042,DOC019,67,Ibuprofen,400mg,As needed,5,2023-04-09,active
+PAT0083,DOC010,166,Metformin,500mg,Twice daily,90,2024-03-31,active
+PAT0078,DOC013,48,Amlodipine,5mg,Once daily,30,2023-07-15,completed
+PAT0031,DOC013,46,Paracetamol,500mg,As needed,7,2022-07-02,active
+PAT0050,DOC013,146,Pantoprazole,40mg,Before meals,14,2022-06-16,discontinued
+PAT0039,DOC016,222,Atorvastatin,10mg,Once daily,90,2022-05-04,discontinued
+PAT0078,DOC005,184,Paracetamol,500mg,As needed,7,2023-12-03,discontinued
+PAT0048,DOC017,103,Amlodipine,5mg,Once daily,30,2024-05-02,completed
+PAT0061,DOC009,289,Metoprolol,25mg,Twice daily,30,2023-02-02,discontinued
+PAT0097,DOC014,189,Amoxicillin,500mg,Three times daily,7,2022-04-03,discontinued
+PAT0081,DOC014,48,Atorvastatin,10mg,Once daily,90,2023-03-21,active
+PAT0060,DOC008,80,Sertraline,50mg,Once daily,90,2022-12-16,completed
+PAT0083,DOC017,43,Sertraline,50mg,Once daily,90,2023-10-07,completed
+PAT0011,DOC016,154,Metoprolol,25mg,Twice daily,30,2023-03-24,active
+PAT0039,DOC008,268,Atorvastatin,10mg,Once daily,90,2023-12-02,completed
+PAT0007,DOC018,40,Paracetamol,500mg,As needed,7,2023-08-06,active
+PAT0066,DOC014,212,Sertraline,50mg,Once daily,90,2022-04-21,active
+PAT0093,DOC019,130,Metoprolol,25mg,Twice daily,30,2023-11-08,completed
+PAT0011,DOC017,9,Paracetamol,500mg,As needed,7,2023-08-23,active
+PAT0024,DOC013,24,Metoprolol,25mg,Twice daily,30,2022-07-03,active
+PAT0091,DOC010,161,Amoxicillin,500mg,Three times daily,7,2024-06-16,discontinued
+PAT0086,DOC015,136,Metoprolol,25mg,Twice daily,30,2024-02-15,completed
+PAT0024,DOC003,133,Atorvastatin,10mg,Once daily,90,2022-08-05,discontinued
+PAT0069,DOC001,3,Amlodipine,5mg,Once daily,30,2023-03-21,completed
+PAT0022,DOC016,236,Amlodipine,5mg,Once daily,30,2022-01-14,discontinued
+PAT0085,DOC020,250,Amoxicillin,500mg,Three times daily,7,2024-06-08,completed
+PAT0079,DOC012,203,Ibuprofen,400mg,As needed,5,2024-04-12,completed
+PAT0018,DOC001,98,Amlodipine,5mg,Once daily,30,2022-05-09,active
+PAT0025,DOC001,108,Metformin,500mg,Twice daily,90,2023-12-14,completed
+PAT0031,DOC014,276,Atorvastatin,10mg,Once daily,90,2023-10-28,active
+PAT0099,DOC015,76,Amlodipine,5mg,Once daily,30,2022-11-05,completed
+PAT0015,DOC006,79,Amoxicillin,500mg,Three times daily,7,2022-01-23,discontinued
